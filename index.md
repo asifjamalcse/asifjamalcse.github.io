@@ -60,7 +60,7 @@ I developed **DentSeg-EDA**, published in *Neurocomputing*, and am developing **
 <div class="timeline-callout callout-bottom"><strong>Publications and recognition</strong><ul><li>Attended the main MICCAI conference in Daejeon.</li><li>Published DentSeg-EDA in <em>Neurocomputing</em>.</li><li>Received the ICAIIC Excellent Paper Award.</li><li>Published the MambaTeeth conference paper.</li></ul></div>
 </li>
 <li class="timeline-stage top">
-<div class="timeline-callout callout-top"><strong>Research and funding</strong><ul><li>Prepared manuscripts on DentSegPlus and sparse-view 3D CT synthesis, both under submission.</li><li>Published a paper in <em>PeerJ Computer Science</em>.</li><li>Received the ROOKIE Research Support Program Grant.</li><li>Attended the main AAAI conference in Jeju.</li><li>Ph.D open defence in December.</li></ul></div>
+<div class="timeline-callout callout-top"><strong>Research and funding</strong><ul><li>Prepared manuscripts on DentSegPlus and sparse-view 3D CT synthesis, both under submission.</li><li>Published a paper in <em>PeerJ Computer Science</em>.</li><li>Received the ROOKIE Research Support Program Grant.</li><li>Attended the main AAAI conference in Jeju.</li><li>Ph.D open defence in December. </li></ul></div>
 <div class="timeline-connector connector-top"></div><div class="timeline-arrow">2026</div><div class="timeline-connector connector-bottom"></div>
 <div class="timeline-callout callout-bottom"></div>
 </li>
